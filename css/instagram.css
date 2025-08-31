@@ -1,0 +1,26 @@
+.main{
+    border: 1px solid black;
+    background-color: black;
+    height: 680px;
+    width: 100%;
+}
+.left{
+     border: 1px solid #efe1e1;
+    background-color: black;
+    height: 600px;
+    width: 50%;
+    float: left;
+}
+.right{
+    border: 1px solid whitesmoke;
+    background-color: black;
+    height: 600px;
+    width: 49.%;
+    color: rgb(239, 231, 231);
+}
+.foter{
+    border: 1px solid black;
+    background-color: black;
+    height: 80px;
+    width: 100%;
+}

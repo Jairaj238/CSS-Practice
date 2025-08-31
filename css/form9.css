@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(228, 157, 169);
+}
+form{
+    background-color: rgb(245, 10, 10);
+    color: white;
+}
+button{
+    width: 30%;
+}

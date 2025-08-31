@@ -1,0 +1,35 @@
+h1{
+    background-color: rgb(29, 192, 246);
+    color: white;
+
+}
+button{
+    background-color: rgb(152, 189, 99);
+    color: white;
+}
+.first{
+    height: 25px;
+  
+    
+    border-left: solid red;
+}
+.last{
+    height: 25px;
+    border-left: 2px solid greenyellow ;
+}
+.em{
+    height: 25px;
+    border-left: 2px solid greenyellow ;
+}
+.seem{
+    height: 25px;
+   border-left: 2px solid greenyellow ;
+}
+.pass{
+    height: 25px;
+    border-left: 2px solid greenyellow ;
+}
+.passs{
+    height: 25px;
+    border-left: 2px solid greenyellow ;
+}

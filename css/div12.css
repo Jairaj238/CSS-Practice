@@ -1,0 +1,122 @@
+.demo{
+    border: 1px solid black;
+    background-color: red;
+    height: 680px;
+    width: 100%;
+}
+.a{
+     border: 1px solid black;
+    background-color: rgb(216, 186, 186);
+    height: 136px;
+    width: 100%;
+}
+.b{
+     border: 1px solid black;
+    background-color: rgb(0, 51, 255);
+    height: 136px;
+    width: 100%;
+}
+.c{
+     border: 1px solid black;
+    background-color: rgb(255, 0, 179);
+    height: 136px;
+    width: 100%;
+}
+.d{
+     border: 1px solid black;
+    background-color: rgb(242, 255, 0);
+    height: 136px;
+    width: 100%;
+}
+.e{
+     border: 1px solid black;
+    background-color: rgb(77, 137, 145);
+    height: 136px;
+    width: 100%;
+}
+.ab{
+     border: 1px solid black;
+    background-color: rgb(255, 166, 0);
+    height: 68px;
+    width: 100%;
+}
+.ac{
+     border: 1px solid black;
+    background-color: rgb(4, 255, 0);
+    height: 68px;
+    width: 100%;
+}
+.ad{
+     border: 1px solid black;
+    background-color: rgb(220, 143, 237);
+    height: 68px;
+    width: 50%;
+}
+.ae{
+     border: 1px solid black;
+    background-color: rgb(87, 238, 244);
+    height: 68px;
+    width: 50%;
+}
+.ca{
+     border: 1px solid black;
+    background-color: rgb(0, 255, 21);
+    height: 136px;
+    width: 25%;
+    float: left;
+}
+.cb{
+     border: 1px solid black;
+    background-color: rgb(157, 188, 202);
+    height: 136px;
+    width: 25%;
+    float: left;
+}
+.cc{
+     border: 1px solid black;
+    background-color: rgb(252, 175, 190);
+    height: 136px;
+    width: 25%;
+    float: right;
+}
+.da{
+     border: 1px solid black;
+    background-color: rgb(255, 0, 212);
+    height: 136px;
+    width: 33.3%;
+    float: left;
+}
+.db{
+     border: 1px solid black;
+    background-color: rgb(98, 28, 116);
+    height: 136px;
+    width: 33.3%;
+    float: right;
+}
+.ea{
+     border: 1px solid black;
+    background-color: red;
+    height: 45.3px;
+    width: 100%;
+}
+.eb{
+     border: 1px solid black;
+    background-color: rgb(195, 255, 0);
+    height: 45.3px;
+    width: 100%;
+
+}
+.eba{
+     border: 1px solid black;
+    background-color: rgb(27, 82, 232);
+    height: 45.5px;
+    width: 33%;
+    float: left;
+}
+.ebb{
+     border: 1px solid black;
+    background-color: rgb(0, 255, 204);
+    height: 45.5px;
+    width: 33%;
+    float: right;
+}

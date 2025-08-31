@@ -1,0 +1,23 @@
+.hi{
+     border: 1px solid rgb(246, 243, 243);
+    background-color: white;
+    height: 50px;
+    width: 100%;
+    text-transform: uppercase;
+}
+.yoo{
+     border: 1px solid rgb(246, 243, 243);
+    background-color: white;
+    height: 50px;
+    width: 100%;
+    text-transform: lowercase;
+
+}
+.hoo{
+     border: 1px solid rgb(246, 243, 243);
+    background-color: white;
+    height: 50px;
+    width: 100%;
+    text-transform: capitalize;
+
+}

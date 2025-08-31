@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="ResultServlet.java">
+  <meta charset="UTF-8">
+  <title>Grade Analyzer</title>
+  <style>
+    body { font-family: Arial; padding: 20px; background: #f0f0f0; }
+    .container { background: white; padding: 20px; border-radius: 10px; width: 400px; margin: auto; }
+    input[type="text"] { width: 100%; padding: 10px; }
+    input[type="submit"] { padding: 10px 20px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>📊 Grade Analyzer</h2>
+    <form action="analyze" method="post">
+      <label>Enter grades (comma-separated):</label>
+      <input type="text" name="grades" placeholder="e.g. 80, 90, 45">
+      <input type="submit" value="Analyze">
+    </form>
+  </div>
+</body>
+</html>

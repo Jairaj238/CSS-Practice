@@ -1,0 +1,94 @@
+.main{
+    border: 1px solid rgb(22, 21, 21);
+    background-color: white;
+    height: 2000px;
+    width: 100%;
+}
+.hader{
+     border: 1px solid rgb(22, 21, 21);
+    background-color: white;
+    height: 50px;
+    width: 100%;
+}
+.upper{
+     border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width: 100%;
+}
+.lower{
+     border: 1px solid rgb(3, 25, 76);
+    background-color: rgb(7, 23, 87);
+    height: 20px;
+    width: 100%;
+}
+.amazonlogo{
+      border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width:8.3%;
+    float: left;
+}
+.location{
+    border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width:8.3%;
+    float: left;
+    color: white;
+}
+.searchbox{
+    border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width:50%;
+    float: left;
+}
+.language{
+    border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width:8.3%;
+    float: left;
+}
+.login{
+    border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width:8.3%;
+    float: left;
+}
+.orders{
+    border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width:8.3%;
+    float: left;
+}
+.cart{
+     border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width:8.%;
+    float: left;
+}
+.checkbox{
+     border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width: 10%;;
+    float: left;
+    
+}
+.search{
+     border: 1px solid rgb(22, 21, 21);
+    background-color: rgb(7, 23, 87);
+    height: 30px;
+    width:40%%;
+    float: left;
+
+}
+#search{
+    height: 100%;
+    width: 100%;
+}

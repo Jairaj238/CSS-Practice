@@ -1,0 +1,242 @@
+.main{
+    border: 1px solid black;
+    background-color:  rgb(190, 226, 249);
+    height: 680px;
+    width: 100%;
+}
+.hader{
+    border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 100%;
+
+  
+}
+.condiglab{
+     border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 15%;
+    float: left;
+    padding-bottom: 20px;
+    
+}
+.txt{
+    color: white;
+    border: none;
+}
+
+.home{
+    border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 10%;
+    float: left;
+    text-align: center;
+    padding-top: 20px;
+   
+}
+.ha{
+    color: white;
+    text-decoration: none;
+}
+.services{
+    border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 10%;
+    float: left;
+    text-align: center;
+    padding-top: 20px;
+
+}
+.sa{
+    color: white;
+    text-decoration: none;
+}
+.products{
+    border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 10%;
+    float: left;
+    text-align: center;
+    padding-top: 20px;
+ 
+}
+.pa{
+    color: white;
+    text-decoration: none;
+}
+.contact{
+     border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 10%;
+    float: left;
+    text-align: center;
+    padding-top: 20px;
+    
+}
+.ca{
+    color: white;
+    text-decoration: none;
+}
+.searchimg{
+     border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 44.3%;
+    float: left;
+    text-align: right;
+    padding-top: 20px;
+    
+}
+.empty{
+    border: 1px solid black;
+    background-color:  rgb(190, 226, 249);
+    height: 50px;
+    width: 100%;
+    
+}
+.midel{
+    border: 1px solid black;
+    background-color:rgb(190, 226, 249) ;
+    height: 50px;
+    width: 100%;
+   
+}
+.searchbox{
+     border: 1px solid black;
+    background-color:rgb(85, 85, 245) ;
+    height: 50px;
+    width: 100%;
+    
+}
+.coding{
+     border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 15%;
+    float: left;
+    padding-bottom: 20px;
+   
+}
+.searchimga{
+    border: 1px solid black;
+    background-color: rgb(239, 239, 247);
+    height: 50px;
+    width: 2%;
+    float: left;
+    text-align: right;
+    padding-bottom: 20px;
+   
+}
+.sea{
+    height: 30px;
+    width: 100%;
+    text-align: center;
+    
+}
+.search{
+     border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 77.98%;
+    float: left;
+    padding-bottom: 20px;
+    
+}
+.crossimg{
+     border: 1px solid black;
+    background-color: rgb(85, 85, 245);
+    height: 50px;
+    width: 4.59%;
+    float: right;
+    padding-bottom: 20px;
+   
+}
+.em2{
+    border: 1px solid black;
+    background-color:  rgb(190, 226, 249);
+    height: 50px;
+    width: 100%;
+    
+}
+.foter{
+    border: 1px solid black;
+    background-color: rgb(190, 226, 249);
+    height: 530px;
+    width: 100%;
+    
+}
+.black{
+     border: 1px solid black;
+    background-color: rgb(17, 17, 17);
+    height: 530px;
+    width: 30%;
+    float: left;
+    
+}
+.crosim{
+     border: 1px solid black;
+    background-color:  rgb(17, 17, 17);
+    height: 20%;
+    width: 100%;
+    text-align: right;
+}
+.homeb{
+    border: 1px solid black;
+    background-color:  rgb(17, 17, 17);
+    height: 20%;
+    width: 100%;
+}
+.hhh{
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+.sss{
+    color: white;
+    text-decoration: none;
+}
+.ppp{
+    color: white;
+    text-decoration: none;
+}
+.ccc{
+    color: white;
+    text-decoration: none;
+}
+.serb{
+    border: 1px solid black;
+    background-color:  rgb(17, 17, 17);
+    height: 20%;
+    width: 100%;
+}
+.prob{
+    border: 1px solid black;
+    background-color:  rgb(17, 17, 17);
+    height: 20%;
+    width: 100%;
+}
+.conb{
+    border: 1px solid black;
+    background-color:  rgb(17, 17, 17));
+    height: 20%;
+    width: 100%;
+}
+.responsive{
+     border: 1px solid black;
+    background-color: rgb(190, 226, 249);
+    height: 530px;
+    width: 69.69%;
+    float: right;
+}
+.reee{
+    color:rgb(85, 85, 245) ;
+}
+.using{
+    color: white;
+    background-color:rgb(85, 85, 245) ;
+}

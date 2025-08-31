@@ -1,0 +1,697 @@
+.main{
+    border: 1px solid black;
+    background-color: white;
+    height: 5000px;
+    width: 100%;
+}
+.hader{
+     border: 1px solid black;
+    background-color: white;
+    height: 150px;
+    width: 100%;
+}
+.upper{
+       border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 50px;
+    width: 100%;
+}
+.empty{
+    border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 50px;
+    width: 20%;
+    float: left;
+}
+.icon{
+    border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 50px;
+    width: 50%;
+    float: left;
+}
+.insta{
+    border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 50px;
+    width: 10%;
+    float: left;
+}
+.faceboook{
+    border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 50px;
+    width: 10%;
+    float: left;
+}
+.tut{
+    border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 50px;
+    width: 10%;
+    float: left;
+}
+.ln{
+    border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 50px;
+    width: 10%;
+    float: left;
+}
+.long{
+    border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 50px;
+    width: 29%;
+    float: right;
+}
+.lower{
+       border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 100%;
+}
+.img{
+     border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 20%;
+    float: left;
+}
+
+.home{
+     border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 10%;
+    float: left;
+    
+}
+.about{
+     border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 10%;
+    float: left;
+}
+.product{
+     border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 10%;
+    float: left;
+}
+.blog{
+     border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 10%;
+    float: left;
+}
+.contact{
+     border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 10%;
+    float: left;
+}
+.sign{
+     border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 10%;
+    float: left;
+}
+.login{
+     border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 10%;
+    float: right;
+}
+.midel{
+     border: 1px solid black;
+    background-color: white;
+    height: 3350px;
+    width: 100%;
+}
+.first{
+     border: 1px solid black;
+    background-color: white;
+    height: 350px;
+    width: 100%;
+}
+.why{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 100%;
+}
+.data{
+     border: 1px solid black;
+    background-color: white;
+    height: 600px;
+    width: 100%;
+}
+.yello{
+      border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 600px;
+    width: 10%;
+    float: left;
+     
+}
+.white{
+      border: 1px solid black;
+    background-color: white;
+    height: 600px;
+    width: 80%;
+    float: left;
+}
+.router{
+    border: 1px solid black;
+    background-color: white;
+    height: 570px;
+    width: 25%;
+    float: left;
+}
+.roupper{
+    border: 1px solid black;
+    background-color: white;
+    height: 520px;
+    width: 100%;
+}
+.rolower{
+     border: 1px solid black;
+    background-color: white;
+    height: 50px;
+    width: 100%;
+}
+.current{
+    border: 1px solid black;
+    background-color: white;
+    height: 570px;
+    width: 25%;
+    float: left;
+}
+.cuupper{
+    border: 1px solid black;
+    background-color: white;
+    height: 520px;
+    width: 100%;
+}
+.culower{ 
+    border: 1px solid black;
+    background-color: white;
+    height: 50px;
+    width: 100%;
+}
+.cabel{
+     border: 1px solid black;
+    background-color: white;
+    height: 570px;
+    width: 25%;
+    float: left;
+}
+.caupper{
+    border: 1px solid black;
+    background-color: white;
+    height: 520px;
+    width: 100%;
+}
+.calower{
+     border: 1px solid black;
+    background-color: white;
+    height: 50px;
+    width: 100%;
+}
+.tv{
+     border: 1px solid black;
+    background-color: white;
+    height: 570px;
+    width: 24%;
+    float: right;
+}
+.tupper{
+     border: 1px solid black;
+    background-color: white;
+    height: 520px;
+    width: 100%;
+}
+.tlower{
+     border: 1px solid black;
+    background-color: white;
+    height: 49px;
+    width: 100%;
+}
+
+.read{
+     border: 1px solid black;
+    background-color: white;
+    height: 30px;
+    width: 100%;
+    float: right;
+}
+.mor{
+    
+}
+.secondco{
+     border: 1px solid black;
+    background-color:  rgb(252, 172, 23);
+    height: 600px;
+    width: 9%;
+    float: right;
+     
+}
+.service{
+    border: 1px solid black;
+    background-color: white;
+    height: 780px;
+    width: 100%;
+}
+.process{
+    border: 1px solid black;
+    background-color: white;
+    height: 200px;
+    width: 100%;
+}
+.se{
+    color: orange;
+}
+.alll{
+    border: 1px solid black;
+    background-color: white;
+    height: 500px;
+    width: 100%;
+}
+.whiteone{
+    border: 1px solid black;
+    background-color: white;
+    height: 500px;
+    width: 10%;
+    float: left;
+}
+.whitetwo{
+    border: 1px solid black;
+    background-color: white;
+    height: 500px;
+    width: 80%;
+    float: left;
+}
+.fast{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 33.3%;
+    float: left;
+}
+.fastimg{
+    border: 1px solid black;
+    background-color: white;
+    height: 50%;
+    width: 100%;
+    float: left;
+}
+.fasttxt{
+     border: 1px solid black;
+    background-color: white;
+    height: 49%;
+    width: 100%;
+    float: left;
+}
+.secure{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 33.3%;
+    float: left;
+}
+.secureimg{
+    border: 1px solid black;
+    background-color: white;
+    height: 50%;
+    width: 100%;
+    float: left;
+}
+.securetxt{
+     border: 1px solid black;
+    background-color: white;
+    height: 49%;
+    width: 100%;
+    float: left;
+}
+.expert{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 33%;
+    float: right;
+}
+.expertimg{
+    border: 1px solid black;
+    background-color: white;
+    height: 50%;
+    width: 100%;
+    float: left;
+}
+.experttxt{
+     border: 1px solid black;
+    background-color: white;
+    height: 49%;
+    width: 100%;
+    float: left;
+}
+.affor{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 33.3%;
+    float: left;
+}
+.afforimg{
+    border: 1px solid black;
+    background-color: white;
+    height: 50%;
+    width: 100%;
+    float: left;
+}
+.affortxt{
+     border: 1px solid black;
+    background-color: white;
+    height: 49%;
+    width: 100%;
+    float: left;
+}
+.days{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 33.3%;
+    float: left;
+}
+.daysimg{
+    border: 1px solid black;
+    background-color: white;
+    height: 50%;
+    width: 100%;
+    float: left;
+}
+.daystxt{
+     border: 1px solid black;
+    background-color: white;
+    height: 49%;
+    width: 100%;
+    float: left;
+}
+.award{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 33%;
+    float: right;
+}
+.awardimg{
+    border: 1px solid black;
+    background-color: white;
+    height: 50%;
+    width: 100%;
+    float: left;
+}
+.awardtxt{
+     border: 1px solid black;
+    background-color: white;
+    height: 49%;
+    width: 100%;
+    float: left;
+}
+.whitethree{
+    border: 1px solid black;
+    background-color: white;
+    height: 500px;
+    width: 9.%;
+    float: right;
+}
+.our{
+      border: 1px solid black;
+    background-color: white;
+    height: 80px;
+    width: 100%;
+}
+.ou{
+    color: orange;;
+}
+.products{
+    border: 1px solid black;
+    background-color: white;
+    height: 700px;
+    width: 100%;
+}
+.whleft{
+    border: 1px solid black;
+    background-color: white;
+    height: 700px;
+    width: 10%;
+    float: left;
+}
+.whitecen{
+    border: 1px solid black;
+    background-color: white;
+    height: 700px;
+    width: 80%;
+    float: left;
+}
+.whitecenup{
+    border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 100%;
+}
+.whitecenmi{
+    border: 1px solid black;
+    background-color: white;
+    height: 500px;
+    width: 100%;
+}
+.norup{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 100%;
+}
+.norton{
+     border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 25%;
+    float: left;
+}
+.nortonup{
+    border: 1px solid black;
+    background-color: white;
+    height: 60%;
+    width: 100%;
+}
+    
+.nortonlo{
+     border: 1px solid black;
+    background-color: white;
+    height: 39%;
+    width: 100%;
+}
+.nor{
+     border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 25%;
+    float: left;
+}
+.norup{
+     border: 1px solid black;
+    background-color: white;
+    height: 60%;
+    width: 100%;
+}
+.norlo{
+     border: 1px solid black;
+    background-color: white;
+    height: 39%;
+    width: 100%;
+}
+.norpa{
+     border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 25%;
+    float: left;
+}
+.norpaup{
+     border: 1px solid black;
+    background-color: white;
+    height: 60%;
+    width: 100%;
+}
+.norpalo{
+     border: 1px solid black;
+    background-color: white;
+    height: 39%;
+    width: 100%;
+}
+.nort{
+    border: 1px solid black;
+    background-color: white;
+    height: 250px;
+    width: 24.4%;
+    float: right;
+}
+.nortup{
+     border: 1px solid black;
+    background-color: white;
+    height: 60%;
+    width: 100%;
+
+}
+.nortlo{
+     border: 1px solid black;
+    background-color: white;
+    height: 39%;
+    width: 100%;
+}
+.intup{
+    border: 1px solid black;
+    background-color: white;
+    height: 249px;
+    width: 100%;
+}
+.int{
+    border: 1px solid black;
+    background-color: white;
+    height: 249px;
+    width: 25%;
+    float: left;
+}
+.intxup{
+     border: 1px solid black;
+    background-color: white;
+    height: 60%;
+    width: 100%;
+}
+.intlo{
+     border: 1px solid black;
+    background-color: white;
+    height: 39%;
+    width: 100%;
+}
+.inte{
+    border: 1px solid black;
+    background-color: white;
+    height: 249px;
+    width: 25%;
+    float: left;
+}
+.inteup{
+     border: 1px solid black;
+    background-color: white;
+    height: 60%;
+    width: 100%;
+}
+.intelo{
+     border: 1px solid black;
+    background-color: white;
+    height: 39%;
+    width: 100%;
+}
+.inter{
+    border: 1px solid black;
+    background-color: white;
+    height: 249px;
+    width: 25%;
+    float: left;
+}
+.interup{
+     border: 1px solid black;
+    background-color: white;
+    height: 60%;
+    width: 100%;
+}
+.interlo{
+     border: 1px solid black;
+    background-color: white;
+    height: 39%;
+    width: 100%;
+}
+.intern{
+    border: 1px solid black;
+    background-color: white;
+    height: 249px;
+    width: 24.4%;
+    float: right;
+}
+.internup{
+     border: 1px solid black;
+    background-color: white;
+    height: 60%;
+    width: 100%;
+}
+.internlo{
+     border: 1px solid black;
+    background-color: white;
+    height: 39%;
+    width: 100%;
+}
+.whitecenlo{
+    border: 1px solid black;
+    background-color: white;
+    height: 100px;
+    width: 100%;
+}
+.whiteright{
+    border: 1px solid black;
+    background-color: white;
+    height: 700px;
+    width: 9.59%;
+    float: right;
+}
+.client{
+    border: 1px solid black;
+    background-color: white;
+    height: 400px;
+    width: 100%;
+}
+.say{
+      border: 1px solid black;
+    background-color: white;
+    height: 20%;
+    width: 100%;
+}
+.jone{
+      border: 1px solid black;
+    background-color: white;
+    height: 30%;
+    width: 100%;
+}
+.jonee{
+     border: 1px solid black;
+    background-color: white;
+    height: 100%;
+    width: 10%;
+    float: left;
+}
+.jonetxt{
+    border: 1px solid black;
+    background-color: white;
+    height: 100%;
+    width: 89.76%;
+    float: right;
+}
+.guys{
+      border: 1px solid black;
+    background-color: white;
+    height: 50%;
+    width: 100%;
+}
+.req{
+    border: 1px solid black;
+    background-color: white;
+    height: 300px;
+    width: 100%;
+}

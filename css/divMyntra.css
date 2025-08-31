@@ -1,0 +1,122 @@
+.main{
+    border: 1px solid black;
+    background-color: white;
+    height: 3000px;
+    width: 100%;
+}
+.hader{
+      border: 1px solid black;
+    background-color: white;
+    height: 180px;
+    width: 100%;
+}
+.midel{
+      border: 1px solid black;
+    background-color: white;
+    height: 2000px;
+    width: 100%;
+}
+.foter{
+      border: 1px solid black;
+    background-color: white;
+    height: 380px;
+    width: 100%;
+}
+.icon{
+      border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 100%;
+}
+.tital{
+     border: 1px solid black;
+    background-color: white;
+    height: 120px;
+    width: 100%;
+}
+.myn{
+      border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 6.25%;
+    float: left;
+}
+.mem{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 6%;
+    float: left;
+}
+.womam{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 6.25%;
+    float: left;
+}
+.kids{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 6.25%;
+    float: left;
+}
+.home{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 6.25%;
+    float: left;
+}   
+.beauty{ border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 6.25%;
+    float: left;
+}
+.genz{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 6.25%;
+    float: left;
+}
+.studio{ border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 6.25%;
+    float: left;
+}
+.search{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 40%;
+    float: left;
+}
+.profil{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 3%;
+    float: left;
+}
+.list{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 3%;
+    float: left;
+}
+.bag{
+     border: 1px solid black;
+    background-color: white;
+    height: 70px;
+    width: 2.%;
+    float: right;
+}
+.photo{
+     border: 1px solid black;
+    background-color: white;
+}

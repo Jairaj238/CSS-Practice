@@ -1,0 +1,57 @@
+.main{
+    border: 1px solid black;
+    background-color: white;
+    height: 700px;
+    width: 100%;
+}
+.main1{
+     border: 1px solid black;
+    background-color: white;
+    height: 700px;
+    width: 50%;
+    float: left;
+    display: block;
+}
+.main2{
+     border: 1px solid black;
+    background-color: white;
+    height: 700px;
+    width: 49.7%;
+    float: right;
+    display: inline;
+}
+.b1{
+    border: 1px solid black;
+    height: 200px;
+    width: 100%;
+    background-image: url("buger.avif");
+   display: block;
+}
+.b2{
+    border: 1px solid black;
+    height: 200px;
+    width: 100%;
+    background-image: url("buger.avif");
+   display: block;
+}
+.b3{
+    border: 1px solid black;
+    height: 200px;
+    width: 100%;
+    background-image: url("buger.avif");
+   display: block;
+}
+.m1{
+    border: 1px solid black;
+    height: 200px;
+    width: 20%;
+    background-image: url("buger.avif");
+    display: inline;
+}
+.m2{
+    border: 1px solid black;
+    height: 200px;
+    width: 20%;
+    background-image: url("buger.avif");
+   display: inline;
+}
